@@ -110,4 +110,5 @@ create policy "Users can view own chat history"
 create policy "Users can insert own chat messages"
   on public.chat_history
   for insert
+  
   with check (auth.uid() = user_id);
